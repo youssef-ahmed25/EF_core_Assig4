@@ -5,6 +5,8 @@ VisualStudioVersion = 17.13.35919.96 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EF_core_Assig4", "EF_core_Assig4\EF_core_Assig4.csproj", "{CB05D059-E639-4881-80A0-9911DC9F732B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseFirst", "DatabaseFirst\DatabaseFirst.csproj", "{4C13D73F-29E3-43DD-AA2E-28254FDAB671}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{CB05D059-E639-4881-80A0-9911DC9F732B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CB05D059-E639-4881-80A0-9911DC9F732B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CB05D059-E639-4881-80A0-9911DC9F732B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C13D73F-29E3-43DD-AA2E-28254FDAB671}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C13D73F-29E3-43DD-AA2E-28254FDAB671}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C13D73F-29E3-43DD-AA2E-28254FDAB671}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C13D73F-29E3-43DD-AA2E-28254FDAB671}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
